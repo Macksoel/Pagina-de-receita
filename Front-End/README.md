@@ -7,7 +7,7 @@ Programa exclusivo e gratuito, promovido pela Rocketseat para ensino de tecnolog
 
 
 <p align="center">
-  <img alt="License" src="./assets/Foto.jpeg">
+  <img alt="Pagina de recita" src="./assets/foto.jpeg" width="100%">
 </p>
 
 
